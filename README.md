@@ -13,7 +13,7 @@ https://github.com/oss-review-toolkit/ort-governance/blob/master/CHARTER.md
 As per ORT's charter, the project has a Technical Steering Committee (TSC) made up of the following members (in alphabetical order):
 
 - Frank Viernau ([@fviernau](https://github.com/fviernau))
-- Marcel Bochtler ([@MarcelBochtler](https://github.com/MarcelBochtler))
+- Marcel Roth ([@MarcelRothDev](https://github.com/MarcelRothDev))
 - Martin Nonnenmacher ([@mnonnenmacher](https://github.com/mnonnenmacher))
 - Sebastian Schuberth ([@sschuberth](https://github.com/sschuberth))
 - Thomas Steenbergen ([@tsteenbe](https://github.com/tsteenbe))
@@ -35,7 +35,7 @@ You can find the meeting minutes in the [minutes directory](./minutes/) in this 
 
 Unless otherwise indicated the below names in the minutes refer to the following persons:
 - *Frank*: Frank Viernau ([@fviernau](https://github.com/fviernau))
-- *Marcel*: Marcel Bochtler ([@MarcelBochtler](https://github.com/MarcelBochtler))
+- *Marcel*: Marcel Roth ([@MarcelRothDev](https://github.com/MarcelRothDev))
 - *Martin*: Martin Nonnenmacher ([@mnonnenmacher](https://github.com/mnonnenmacher))
 - *Sebastian*: Sebastian Schuberth ([@sschuberth](https://github.com/sschuberth))
 - *Thomas*: Thomas Steenbergen ([@tsteenbe](https://github.com/tsteenbe))
